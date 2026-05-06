@@ -32,7 +32,7 @@
     "string-crypto": "2.0.2",
     "simple-git": "3.10.0",
     "pino": "8.3.0 ",
-    "link-preview-js":"2.1.15",
+    "link-preview-js":"4.0.1",
     "mongodb": "^4.3.1",
     "node-webpmux": "^3.1.0",
     "node-cron": "3.0.1",
